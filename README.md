@@ -1,39 +1,39 @@
-# Fundamentals of Machine Learning: Labs & Challenges
+# Fundamentos de Machine Learning: laboratorios y retos
 
-Coursework from **IBIO 2340 – Fundamentos de Machine Learning** (Universidad de los Andes, 2026-2), built in Python on Google Colab. The notebooks go from numerical foundations (NumPy, optimization, gradient descent) to regression, classification, neural networks and CNNs.
+Trabajos del curso **IBIO 2340 – Fundamentos de Machine Learning** (Universidad de los Andes, 2026-2), desarrollados en Python sobre Google Colab. Los notebooks van desde las bases numéricas (NumPy, optimización, descenso de gradiente) hasta regresión, clasificación, redes neuronales y CNN.
 
-All work was done in a team of 3. Notebooks are in Spanish.
+Todo el trabajo se hizo en un equipo de 3 personas.
 
-## Challenges
+## Retos
 
-| Project | Summary | Key results |
+| Proyecto | Resumen | Resultados clave |
 |---|---|---|
-| [Hadron therapy beam classification](retos/reto2-hadronterapia/reto2_hadronterapia.ipynb) | TensorFlow/Keras neural network classifying 10,700 detector events as hadron or gamma ray. 9 configurations compared (scalers incl. Yeo-Johnson, 1–4 hidden layers, SGD/Adam/AdamW, ReLU/GELU/Swish, BatchNorm, Dropout), final model picked with stratified 5-fold cross-validation. | Precision 0.87 · F1 0.83 · ROC-AUC 0.92 · rejects 88.35% of gamma events |
-| [Nurse scheduling optimization](retos/reto1-turnos-enfermeria/reto1_turnos_enfermeria.ipynb) | Integer linear program minimizing weekly payroll for an emergency department under 5-on/2-off shift rules, solved with `scipy.optimize` and proven optimal by exhaustive enumeration and an analytical argument. Includes shadow-price sensitivity analysis. | $8,080/week with 6 nurses · 96.7% utilization · naive rounding fails in 65.7% of near-feasible cases vs. 0.1% for the proposed recovery |
+| [Clasificación de haces en hadronterapia](retos/reto2-hadronterapia/reto2_hadronterapia.ipynb) | Red neuronal en TensorFlow/Keras que clasifica 10,700 eventos de detector como hadrón o rayo gamma. Se compararon 9 configuraciones (escaladores incl. Yeo-Johnson, 1 a 4 capas ocultas, SGD/Adam/AdamW, ReLU/GELU/Swish, BatchNorm, Dropout) y el modelo final se eligió con validación cruzada estratificada de 5 particiones. | Precision 0.87 · F1 0.83 · ROC-AUC 0.92 · rechaza el 88.35% de los rayos gamma |
+| [Programación óptima de turnos de enfermería](retos/reto1-turnos-enfermeria/reto1_turnos_enfermeria.ipynb) | Programa lineal entero que minimiza la nómina semanal de Urgencias con turnos de 5 días de trabajo y 2 de descanso consecutivos, resuelto con `scipy.optimize` y con optimalidad demostrada por enumeración exhaustiva y un argumento analítico. Incluye análisis de sensibilidad con precios sombra. | $8,080/semana con 6 enfermeras · 96.7% de utilización · el redondeo ingenuo falla en el 65.7% de los puntos casi factibles frente al 0.1% del método propuesto |
 
-## Labs
+## Laboratorios
 
-| # | Topic | Notebook |
+| # | Tema | Notebook |
 |---|---|---|
-| 01 | NumPy fundamentals | [lab01_numpy](labs/01-numpy/lab01_numpy.ipynb) |
-| 02 | Visualization with Matplotlib | [lab02_matplotlib](labs/02-matplotlib/lab02_matplotlib.ipynb) |
-| 03 | Data handling with Pandas | [lab03_pandas](labs/03-pandas/lab03_pandas.ipynb) |
-| 04 | Algorithmic thinking | [lab04_pensamiento_algoritmico](labs/04-pensamiento-algoritmico/lab04_pensamiento_algoritmico.ipynb) |
-| 05 | Introduction to optimization | [lab05_optimizacion](labs/05-optimizacion/lab05_optimizacion.ipynb) |
-| 06 | Gradient descent | [lab06_descenso_gradiente](labs/06-descenso-gradiente/lab06_descenso_gradiente.ipynb) |
-| 08 | Gradient descent vs. Newton's method | [lab08_newton](labs/08-metodo-newton/lab08_newton.ipynb) |
-| 09 | Linear regression | [lab09_regresion_lineal](labs/09-regresion-lineal/lab09_regresion_lineal.ipynb) |
-| 10 | Regularized regression | [lab10_regularizacion](labs/10-regularizacion/lab10_regularizacion.ipynb) |
-| 11 | Logistic regression classification | [lab11_regresion_logistica](labs/11-regresion-logistica/lab11_regresion_logistica.ipynb) |
-| 12 | Artificial neural networks | [lab12_redes_neuronales](labs/12-redes-neuronales/lab12_redes_neuronales.ipynb) |
-| 14 | Feature extraction | [lab14_extraccion_caracteristicas](labs/14-extraccion-caracteristicas/lab14_extraccion_caracteristicas.ipynb) |
-| 15 | Convolutional neural networks | [lab15_cnn](labs/15-cnn/lab15_cnn.ipynb) |
+| 01 | Fundamentos de NumPy | [lab01_numpy](labs/01-numpy/lab01_numpy.ipynb) |
+| 02 | Visualización con Matplotlib | [lab02_matplotlib](labs/02-matplotlib/lab02_matplotlib.ipynb) |
+| 03 | Manejo de datos con Pandas | [lab03_pandas](labs/03-pandas/lab03_pandas.ipynb) |
+| 04 | Pensamiento algorítmico | [lab04_pensamiento_algoritmico](labs/04-pensamiento-algoritmico/lab04_pensamiento_algoritmico.ipynb) |
+| 05 | Introducción a la optimización | [lab05_optimizacion](labs/05-optimizacion/lab05_optimizacion.ipynb) |
+| 06 | Descenso de gradiente | [lab06_descenso_gradiente](labs/06-descenso-gradiente/lab06_descenso_gradiente.ipynb) |
+| 08 | Descenso de gradiente y método de Newton | [lab08_newton](labs/08-metodo-newton/lab08_newton.ipynb) |
+| 09 | Regresión lineal | [lab09_regresion_lineal](labs/09-regresion-lineal/lab09_regresion_lineal.ipynb) |
+| 10 | Regresión lineal regularizada | [lab10_regularizacion](labs/10-regularizacion/lab10_regularizacion.ipynb) |
+| 11 | Clasificación por regresión logística | [lab11_regresion_logistica](labs/11-regresion-logistica/lab11_regresion_logistica.ipynb) |
+| 12 | Redes neuronales artificiales | [lab12_redes_neuronales](labs/12-redes-neuronales/lab12_redes_neuronales.ipynb) |
+| 14 | Extracción de características | [lab14_extraccion_caracteristicas](labs/14-extraccion-caracteristicas/lab14_extraccion_caracteristicas.ipynb) |
+| 15 | Redes neuronales convolucionales | [lab15_cnn](labs/15-cnn/lab15_cnn.ipynb) |
 
-## Stack
+## Tecnologías
 
 Python · NumPy · Pandas · Matplotlib · SciPy · Scikit-learn · TensorFlow / Keras · Google Colab
 
-## Notes
+## Notas
 
-- Course datasets are not included; the notebooks keep their saved outputs so results can be read without re-running them.
-- Author: [Daniel Fandiño Bohórquez](https://github.com/Danielnoesta)
+- No se incluyen los datasets del curso; los notebooks conservan sus resultados guardados, así que se pueden leer sin ejecutarlos.
+- Autor: [Daniel Fandiño Bohórquez](https://github.com/Danielnoesta)
