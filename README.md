@@ -27,7 +27,7 @@ Todo el trabajo se hizo en un equipo de 3 personas.
 | 11 | Clasificación por regresión logística | [lab11_regresion_logistica](labs/11-regresion-logistica/lab11_regresion_logistica.ipynb) |
 | 12 | Redes neuronales artificiales | [lab12_redes_neuronales](labs/12-redes-neuronales/lab12_redes_neuronales.ipynb) |
 | 14 | Extracción de características | [lab14_extraccion_caracteristicas](labs/14-extraccion-caracteristicas/lab14_extraccion_caracteristicas.ipynb) |
-| 15 | Redes neuronales convolucionales | [lab15_cnn](labs/15-cnn/lab15_cnn.ipynb) |
+| 15 | Redes neuronales convolucionales y transfer learning (MobileNetV2) | [lab15_cnn](labs/15-cnn/lab15_cnn.ipynb) |
 
 ## Tecnologías
 
